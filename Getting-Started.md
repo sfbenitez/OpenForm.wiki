@@ -43,7 +43,7 @@ Esta es una de las cuestiones que más tiempo me ha costado de decidir. Terrafor
 resource "openstack_compute_instance_v2" "orbit" {
   name = "orbit"
   image_id = "f67e34fb-108d-4418-9a49-4a2dbde5a8f1" # Debian 9.2
-  flavor_id = "44"                                  # 2GB RAM, 2 CPU cores, 50 GB disk
-  key_pair = "os-admin"                             # OS Project
+  flavor_id = "44" # 2GB RAM, 2 CPU cores, 50 GB disk
+  key_pair = "os-admin" # OS Project
   security_groups = ["api_network","tunel_network"]
 }
