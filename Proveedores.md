@@ -17,9 +17,9 @@ Actualmente a traves de OpenForm, podremos incorporar a nuestro plan Terraform l
 Tras dos años de experiencia con OpenStack, conozco bien los principales elementos de este proveedor de nube privada, y me ha resultado un poco más fácil incorporar estos servicios con OpenForm.
 
 Servicios soportados por OpenForm de este proveedor:
-* **Nova**
-* **Neutron**
-* **Cinder**
+* [**Nova**](https://docs.openstack.org/nova/latest/)
+* [**Neutron**](https://docs.openstack.org/neutron/latest/)
+* [**Cinder**](https://docs.openstack.org/cinder/latest/)
 
 # Google Cloud Platform
 Este proveedor tengo pendiente de estudiarlo. Por ahora OpenForm no ofrece soporte a los servicios de GCP.
