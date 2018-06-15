@@ -16,7 +16,7 @@ Cuando empecé a utilizar Terraform, tenía la sensación de que la definición 
 
 ## ¿Porqué HCL?
 
-Esta es una de las cuestiones que más tiempo me ha costado de decidir. Terraform soporta dos lenguajes para la definición de infraestructura, HCL y JSON. En un primer momento me decanté por JSON, ya que es un lenguaje estandarizado y muy conocido. Pero hay un factor que veía necesario en la infraestructura como código y me hizo elegir HCL, *los comentarios*. Voy a dejar un ejemplo de un recurso definido tanto en JSON como en HCL, y veréis como los comentarios son esenciales.
+Esta es una de las cuestiones que más tiempo me ha costado de decidir. Terraform soporta dos lenguajes para la definición de infraestructura, HCL y JSON. En un primer momento me decanté por JSON, ya que es un lenguaje estandarizado y muy conocido. Pero hay un factor que veía necesario en la infraestructura como código y me hizo elegir HCL, **los comentarios**. Voy a dejar un ejemplo de un recurso definido tanto en JSON como en HCL, y veréis como los comentarios son esenciales.
 
 Ejemplo de una instancia de OpenStack en formato JSON:
 
