@@ -27,7 +27,7 @@ Este proveedor tengo pendiente de estudiarlo. Por ahora OpenForm no ofrece sopor
 
 # Modelos
 
-Los modelos es como trata Django a las tablas de una base de datos. Uno de los factores más importantes de la aplicación. Los modelos de este proyecto se encuentran en el fichero [models.py](https://github.com/sfbenitez/OpenForm/blob/master/openform/openform/models.py).
+Los modelos es la forma de indicar, como tratará los datos Django en una base de datos. Uno de los factores más importantes de la aplicación. Los modelos de este proyecto se encuentran en el fichero [models.py](https://github.com/sfbenitez/OpenForm/blob/master/openform/openform/models.py).
 
 # Funcionamiento de la aplicación
 
