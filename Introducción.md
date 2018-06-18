@@ -2,6 +2,8 @@
 
 La idea de este proyecto es realizar una aplicación web que ofrezca una capa de abstracción a la aplicación Terraform, permitiendo de una forma sencilla e intuitiva, crear una infraestructura como código para los principales proveedores de nube pública.
 
+Aunque aún estoy barajando cómo incorporarlo a la aplicación, OpenForm podrá realizar el despliegue de la infraestructura.
+
 # Objetivos
 
 Los principales objetivos de este proyecto son:
