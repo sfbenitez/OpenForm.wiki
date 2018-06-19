@@ -68,6 +68,6 @@ Actualmente el proyecto tiene la siguiente estructura de modelos:
 
 # Zona de Administración
 
-En cuanto a los modelos de la zona de administración, es una de las cosas que más me ha sorprendido lo bien que funciona. Los modelos de la zona de administración del proyecto se encuentran en el fichero [admins.py]https://github.com/sfbenitez/OpenForm/blob/master/openform/openform/admin.py).
+En cuanto a los modelos de la zona de administración, es una de las cosas que más me ha sorprendido lo bien que funciona. Los modelos de la zona de administración del proyecto se encuentran en el fichero [admins.py](https://github.com/sfbenitez/OpenForm/blob/master/openform/openform/admin.py).
 
 
